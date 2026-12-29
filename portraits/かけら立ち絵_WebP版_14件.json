@@ -1,0 +1,81 @@
+{
+  "folder": {
+    "uid": "s8JSh5fWO9Qepxxc53mf4uHWUaE2",
+    "folderID": "1747053870651005195",
+    "label": "かけら",
+    "position": 9,
+    "code": "",
+    "portraits": [
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538128.webp",
+        "portraitID": "16982388619080148",
+        "label": "えがお"
+      },
+      {
+        "portraitID": "169823886191304812",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538129.webp",
+        "label": "じと"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538130.webp",
+        "label": "にぱー",
+        "portraitID": "169823886191504616"
+      },
+      {
+        "label": "びっくり",
+        "portraitID": "169823886191509914",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538131.webp"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538132.webp",
+        "portraitID": "169823886191205510",
+        "label": "むす"
+      },
+      {
+        "portraitID": "1747741138864033252",
+        "label": "われとも",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1747741144528254.png"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538133.webp",
+        "portraitID": "16982484529560896",
+        "label": "カタナの姿"
+      },
+      {
+        "label": "優しい笑顔",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538134.webp",
+        "portraitID": "171223096123108914"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538135.webp",
+        "portraitID": "171223101148303617",
+        "label": "刺さった"
+      },
+      {
+        "portraitID": "171223101960104518",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538136.webp",
+        "label": "困った"
+      },
+      {
+        "label": "寝てる",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538137.webp",
+        "portraitID": "171223098096709315"
+      },
+      {
+        "portraitID": "171223098678107616",
+        "label": "引いてる",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538138.webp"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538139.webp",
+        "label": "黒髪むっ",
+        "portraitID": "171223095230501113"
+      },
+      {
+        "portraitID": "17122308827840035",
+        "label": "黒髪無",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/171223092859711.png"
+      }
+    ]
+  }
+}

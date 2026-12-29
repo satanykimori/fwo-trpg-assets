@@ -1,0 +1,41 @@
+{
+  "folder": {
+    "uid": "s8JSh5fWO9Qepxxc53mf4uHWUaE2",
+    "folderID": "5LRfWer9mjECd6aX2edp",
+    "label": "アロス",
+    "position": 3,
+    "code": "",
+    "portraits": [
+      {
+        "portraitID": "1764940192528082497",
+        "label": "^^",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854011830887.webp"
+      },
+      {
+        "portraitID": "17705239162210101630",
+        "label": "びっくり",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854011830888.webp"
+      },
+      {
+        "portraitID": "1764940152757040464",
+        "label": "むす",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854011830889.webp"
+      },
+      {
+        "portraitID": "17705239302630831650",
+        "label": "ウインク",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854011830890.webp"
+      },
+      {
+        "portraitID": "1764940178927006480",
+        "label": "無",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854011830891.webp"
+      },
+      {
+        "portraitID": "17705238806230791621",
+        "label": "照れ",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854011830892.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "folder": {
+    "label": "かけら",
+    "position": 9,
+    "uid": "s8JSh5fWO9Qepxxc53mf4uHWUaE2",
+    "code": "",
+    "portraits": [
+      {
+        "portraitID": "16982388619080148",
+        "label": "えがお",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538128.webp"
+      },
+      {
+        "label": "じと",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538129.webp",
+        "portraitID": "169823886191304812"
+      },
+      {
+        "label": "にぱー",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538130.webp",
+        "portraitID": "169823886191504616"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538131.webp",
+        "label": "びっくり",
+        "portraitID": "169823886191509914"
+      },
+      {
+        "portraitID": "169823886191205510",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538132.webp",
+        "label": "むす"
+      },
+      {
+        "portraitID": "16982484529560896",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538133.webp",
+        "label": "カタナの姿"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538134.webp",
+        "label": "優しい笑顔",
+        "portraitID": "171223096123108914"
+      },
+      {
+        "portraitID": "171223101148303617",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538135.webp",
+        "label": "刺さった"
+      },
+      {
+        "portraitID": "171223101960104518",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538136.webp",
+        "label": "困った"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538137.webp",
+        "portraitID": "171223098096709315",
+        "label": "寝てる"
+      },
+      {
+        "portraitID": "171223098678107616",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538138.webp",
+        "label": "引いてる"
+      },
+      {
+        "label": "黒髪むっ",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798541718538139.webp",
+        "portraitID": "171223095230501113"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/171223092859711.png",
+        "label": "黒髪無",
+        "portraitID": "17122308827840035"
+      }
+    ],
+    "folderID": "t1dAkkYfoZ0gkkQ0Sw9Z"
+  }
+}

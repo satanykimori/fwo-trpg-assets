@@ -1,0 +1,36 @@
+{
+  "folder": {
+    "uid": "s8JSh5fWO9Qepxxc53mf4uHWUaE2",
+    "folderID": "DuYe2f8BePO9NTk2EHAC",
+    "label": "銀河",
+    "position": 3,
+    "code": "",
+    "portraits": [
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540118308102.webp",
+        "portraitID": "170086341387402019",
+        "label": "銀河おこ"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540118308103.webp",
+        "portraitID": "170086339656807718",
+        "label": "銀河こまり"
+      },
+      {
+        "label": "銀河こらー",
+        "portraitID": "170086344374503822",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540118308104.webp"
+      },
+      {
+        "label": "銀河困り笑い",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540118308105.webp",
+        "portraitID": "170086342321202420"
+      },
+      {
+        "label": "銀河笑い",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540118308106.webp",
+        "portraitID": "170086343460600121"
+      }
+    ]
+  }
+}

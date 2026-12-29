@@ -1,0 +1,36 @@
+{
+  "folder": {
+    "uid": "s8JSh5fWO9Qepxxc53mf4uHWUaE2",
+    "folderID": "1751889827836030441",
+    "label": "シャラパール",
+    "position": 8,
+    "code": "",
+    "portraits": [
+      {
+        "portraitID": "1747104826887073117",
+        "label": "うれしい",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854011830897.webp"
+      },
+      {
+        "portraitID": "174710481415106798",
+        "label": "こまった",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854011830898.webp"
+      },
+      {
+        "portraitID": "174710480785105483",
+        "label": "どやっ",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854011830899.webp"
+      },
+      {
+        "portraitID": "17855601400290662084",
+        "label": "ふつう",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540118308100.webp"
+      },
+      {
+        "portraitID": "174710475376904759",
+        "label": "まじめ",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540118308101.webp"
+      }
+    ]
+  }
+}

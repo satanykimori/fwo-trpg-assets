@@ -1,0 +1,41 @@
+{
+  "folder": {
+    "uid": "s8JSh5fWO9Qepxxc53mf4uHWUaE2",
+    "portraits": [
+      {
+        "label": "おこ！",
+        "portraitID": "171298404801308112",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854379585412.webp"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854379585413.webp",
+        "portraitID": "171298405824805213",
+        "label": "こまり"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854379585414.webp",
+        "portraitID": "171298407725708915",
+        "label": "光たくらみ"
+      },
+      {
+        "label": "光ふえん",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854379585415.webp",
+        "portraitID": "171298409439600916"
+      },
+      {
+        "label": "無",
+        "portraitID": "17129839591360405",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854379585416.webp"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854379585417.webp",
+        "portraitID": "171298407022404414",
+        "label": "笑い"
+      }
+    ],
+    "code": "",
+    "position": 7,
+    "label": "ケイム",
+    "folderID": "VyQnaiuYqmeGhxiUFDHv"
+  }
+}

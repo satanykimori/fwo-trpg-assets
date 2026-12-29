@@ -1,0 +1,71 @@
+{
+  "folder": {
+    "uid": "s8JSh5fWO9Qepxxc53mf4uHWUaE2",
+    "folderID": "FBJYOwyksrnRIvkw05ij",
+    "label": "サヤ",
+    "position": 2,
+    "code": "",
+    "portraits": [
+      {
+        "portraitID": "1749366602112076491",
+        "label": "aiめそらし",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854379585418.webp"
+      },
+      {
+        "portraitID": "1749366759175031667",
+        "label": "aiめつぶり",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854379585419.webp"
+      },
+      {
+        "portraitID": "1749366653435087526",
+        "label": "aiやれやれ",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854379585420.webp"
+      },
+      {
+        "portraitID": "1749269413229085248",
+        "label": "ai困り",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854379585421.webp"
+      },
+      {
+        "portraitID": "1749269375474076188",
+        "label": "ai微笑",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854379585422.webp"
+      },
+      {
+        "portraitID": "1749366667412054548",
+        "label": "ai怒り",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854379585423.webp"
+      },
+      {
+        "portraitID": "1749366717722002599",
+        "label": "ai笑顔",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854379585424.webp"
+      },
+      {
+        "label": "ai考え中",
+        "portraitID": "1749269423824037266",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854379585425.webp"
+      },
+      {
+        "label": "こまり",
+        "portraitID": "170048191559907420",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17004623314409.png"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/170046233144212.png",
+        "portraitID": "170048193103302322",
+        "label": "こまりえがお"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/170046233144517.png",
+        "portraitID": "170048192314006321",
+        "label": "にっこり"
+      },
+      {
+        "portraitID": "170048190221802119",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/170046233144110.png",
+        "label": "ふつう"
+      }
+    ]
+  }
+}

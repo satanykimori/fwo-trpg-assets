@@ -1,0 +1,56 @@
+{
+  "folder": {
+    "label": "イングレイ",
+    "code": "",
+    "uid": "s8JSh5fWO9Qepxxc53mf4uHWUaE2",
+    "position": 3,
+    "portraits": [
+      {
+        "label": "えがお",
+        "portraitID": "169132484227806316",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985429255646.webp"
+      },
+      {
+        "label": "こまりえがお",
+        "portraitID": "17016048805210485",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985429255647.webp"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985429255648.webp",
+        "portraitID": "16913247733870899",
+        "label": "こらー！"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985429255649.webp",
+        "label": "じと",
+        "portraitID": "169132483665700915"
+      },
+      {
+        "label": "なんじゃと？",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854292556410.webp",
+        "portraitID": "169132481624606213"
+      },
+      {
+        "label": "にこー",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854292556411.webp",
+        "portraitID": "17016049010680996"
+      },
+      {
+        "portraitID": "169132480955808212",
+        "label": "む？",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854292556412.webp"
+      },
+      {
+        "label": "んー？",
+        "portraitID": "16913247565350697",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854292556412.webp"
+      },
+      {
+        "portraitID": "169132482667206214",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854292556413.webp",
+        "label": "無"
+      }
+    ],
+    "folderID": "ZWb2YfTJDG0wwwKrrouq"
+  }
+}

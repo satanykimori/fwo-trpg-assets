@@ -1,0 +1,41 @@
+{
+  "folder": {
+    "uid": "s8JSh5fWO9Qepxxc53mf4uHWUaE2",
+    "label": "まかつ",
+    "position": 9,
+    "code": "",
+    "portraits": [
+      {
+        "portraitID": "173968400593705815",
+        "label": "うーん",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985437958546.webp"
+      },
+      {
+        "portraitID": "173968402766708118",
+        "label": "えへへい",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985437958547.webp"
+      },
+      {
+        "portraitID": "173968402100707017",
+        "label": "きりっ",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985437958548.webp"
+      },
+      {
+        "portraitID": "173968399982605614",
+        "label": "ぴえん",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985437958549.webp"
+      },
+      {
+        "portraitID": "173968401414000116",
+        "label": "ふつう",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854379585410.webp"
+      },
+      {
+        "portraitID": "173968398952707313",
+        "label": "ぽかーん",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854379585411.webp"
+      }
+    ],
+    "folderID": "2KJghdK0b3IoUsdeK6mk"
+  }
+}

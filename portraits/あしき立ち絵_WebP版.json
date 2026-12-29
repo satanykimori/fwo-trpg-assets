@@ -1,0 +1,41 @@
+{
+  "folder": {
+    "uid": "s8JSh5fWO9Qepxxc53mf4uHWUaE2",
+    "folderID": "zFKlvBpnicAk4x77Uk9s",
+    "label": "あしき",
+    "position": 2,
+    "code": "",
+    "portraits": [
+      {
+        "portraitID": "1792917186430074671",
+        "label": "ランドスケープ",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985390149084.webp"
+      },
+      {
+        "portraitID": "1791805130085058121",
+        "label": "無",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985390149085.webp"
+      },
+      {
+        "portraitID": "1791805123092034115",
+        "label": "おこ",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985390149082.webp"
+      },
+      {
+        "portraitID": "1791805069502008107",
+        "label": "ふつう",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985390149083.webp"
+      },
+      {
+        "portraitID": "179180505282101380",
+        "label": "煽り",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985390149086.webp"
+      },
+      {
+        "portraitID": "179180503482802770",
+        "label": "^^",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985390149081.webp"
+      }
+    ]
+  }
+}

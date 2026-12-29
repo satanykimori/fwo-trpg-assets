@@ -1,0 +1,61 @@
+{
+  "folder": {
+    "code": "",
+    "uid": "s8JSh5fWO9Qepxxc53mf4uHWUaE2",
+    "portraits": [
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540903718118.webp",
+        "label": "えがお",
+        "portraitID": "171682658350704539"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540903718119.webp",
+        "label": "おこ",
+        "portraitID": "171682657313607037"
+      },
+      {
+        "portraitID": "171682657744806238",
+        "label": "こまり",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540903718120.webp"
+      },
+      {
+        "portraitID": "171682656780208836",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540903718121.webp",
+        "label": "びっくり"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540903718122.webp",
+        "label": "マスクなしおこ",
+        "portraitID": "17168267164420645"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540903718123.webp",
+        "label": "マスクなしこまり",
+        "portraitID": "171682682780009514"
+      },
+      {
+        "label": "マスクなしびっくり",
+        "portraitID": "171682681600300413",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540903718124.webp"
+      },
+      {
+        "portraitID": "171682674190706511",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540903718125.webp",
+        "label": "マスクなしわら"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540903718126.webp",
+        "label": "マスクなし無",
+        "portraitID": "171682675505401912"
+      },
+      {
+        "label": "無",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540903718127.webp",
+        "portraitID": "171682656020401935"
+      }
+    ],
+    "label": "シバ改",
+    "position": 8,
+    "folderID": "vIYzFvLlXPLT35apVukY"
+  }
+}

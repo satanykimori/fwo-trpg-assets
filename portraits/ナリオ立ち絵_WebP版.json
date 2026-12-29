@@ -1,0 +1,31 @@
+{
+  "folder": {
+    "uid": "s8JSh5fWO9Qepxxc53mf4uHWUaE2",
+    "folderID": "FAg4EqtUCIiZSQLOAZM8",
+    "label": "ナリオ",
+    "position": 3,
+    "code": "",
+    "portraits": [
+      {
+        "portraitID": "17584148446180691190",
+        "label": "おこ！",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854011830893.webp"
+      },
+      {
+        "portraitID": "17584148304010391163",
+        "label": "こまり",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854011830894.webp"
+      },
+      {
+        "portraitID": "17584148365070711174",
+        "label": "こまりわらい",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854011830895.webp"
+      },
+      {
+        "portraitID": "17584148183130601154",
+        "label": "わらい",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/179854011830896.webp"
+      }
+    ]
+  }
+}

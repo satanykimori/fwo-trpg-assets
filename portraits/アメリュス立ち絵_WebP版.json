@@ -1,0 +1,26 @@
+{
+  "folder": {
+    "uid": "s8JSh5fWO9Qepxxc53mf4uHWUaE2",
+    "folderID": "i87I7BNbpAaQr6UqhALw",
+    "label": "アメリュス",
+    "position": 9,
+    "code": "",
+    "portraits": [
+      {
+        "portraitID": "1747137662766053236",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985377610151.webp",
+        "label": "えがお"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985377610152.webp",
+        "label": "おこ",
+        "portraitID": "1747137677465025250"
+      },
+      {
+        "label": "こまり",
+        "portraitID": "1747137654366092226",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985377610153.webp"
+      }
+    ]
+  }
+}

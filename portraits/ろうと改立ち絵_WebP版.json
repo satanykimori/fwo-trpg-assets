@@ -1,0 +1,36 @@
+{
+  "folder": {
+    "uid": "s8JSh5fWO9Qepxxc53mf4uHWUaE2",
+    "folderID": "1753445121586039773",
+    "label": "ろうと改",
+    "position": 9,
+    "code": "",
+    "portraits": [
+      {
+        "portraitID": "1753445095450028742",
+        "label": "いたい",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985429255641.webp"
+      },
+      {
+        "portraitID": "1753445074516020717",
+        "label": "えがお",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985429255642.webp"
+      },
+      {
+        "portraitID": "1753445083561048726",
+        "label": "こまった",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985429255643.webp"
+      },
+      {
+        "portraitID": "1753445049275061659",
+        "label": "ふつう",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985429255644.webp"
+      },
+      {
+        "portraitID": "1753445030298013643",
+        "label": "わーい",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17985429255645.webp"
+      }
+    ]
+  }
+}

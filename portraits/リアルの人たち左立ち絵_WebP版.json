@@ -1,0 +1,51 @@
+{
+  "folder": {
+    "position": 2,
+    "portraits": [
+      {
+        "label": "はやさ大",
+        "portraitID": "170086336333807816",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17008362475377.png"
+      },
+      {
+        "label": "はやさ小",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17008362475255.png",
+        "portraitID": "170086334810506815"
+      },
+      {
+        "portraitID": "170086337601803317",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/17008362475356.png",
+        "label": "サヤ若"
+      },
+      {
+        "portraitID": "170086341387402019",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540118308102.webp",
+        "label": "銀河おこ"
+      },
+      {
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540118308103.webp",
+        "portraitID": "170086339656807718",
+        "label": "銀河こまり"
+      },
+      {
+        "label": "銀河こらー",
+        "portraitID": "170086344374503822",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540118308104.webp"
+      },
+      {
+        "portraitID": "170086342321202420",
+        "label": "銀河困り笑い",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540118308105.webp"
+      },
+      {
+        "portraitID": "170086343460600121",
+        "label": "銀河笑い",
+        "image": "users/s8JSh5fWO9Qepxxc53mf4uHWUaE2/1798540118308106.webp"
+      }
+    ],
+    "code": "",
+    "label": "リアルの人たち左",
+    "uid": "s8JSh5fWO9Qepxxc53mf4uHWUaE2",
+    "folderID": "DuYe2f8BePO9NTk2EHAC"
+  }
+}
